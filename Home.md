@@ -4,7 +4,7 @@ lang-ref: home
 # klass: home # this line adds a css class to the entire landing page and so applies the styling in main.scss
 layout: home
 preTitle: Welcome to ZooMu
-title: Biodiversity including Zoos, Aquariums, and other living animal collections.
+title: Biodiversity including Zoos, Aquariums, and other living animal Collections.
 description: |
   <div class="mt-6">
     <form action="/occurrence/search" type="get">
