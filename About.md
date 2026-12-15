@@ -1,7 +1,7 @@
 ---
 layout: heroImage
 lang: en
-lang-ref: about
+lang-ref: About
 title: What is the Zoo & Acquarium GBIF Network?
 description: The Zoo & Aquarium GBIF Network includes Zoos, Aquariums, and other living animal collections. It provides data on the living and historical collections from these institutions and is intended for curators, collection managers, investigators, educators, and anyone interested in animals within zoo and aquarium collections. 
 background: "{{53311629187_0404d5ce21_o.jpg}}"
